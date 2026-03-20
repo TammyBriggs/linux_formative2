@@ -1,0 +1,164 @@
+root           1  0.0  0.1 169036 12284 ?        Ss   16:57   0:03 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    16:57   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   16:57   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   16:57   0:00 [rcu_par_gp]
+root           5  0.0  0.0      0     0 ?        I<   16:57   0:00 [slub_flushwq]
+root           6  0.0  0.0      0     0 ?        I<   16:57   0:00 [netns]
+root           8  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/0:0H-events_highpri]
+root          10  0.0  0.0      0     0 ?        I<   16:57   0:00 [mm_percpu_wq]
+root          11  0.0  0.0      0     0 ?        S    16:57   0:00 [rcu_tasks_rude_]
+root          12  0.0  0.0      0     0 ?        S    16:57   0:00 [rcu_tasks_trace]
+root          13  0.0  0.0      0     0 ?        S    16:57   0:00 [ksoftirqd/0]
+root          14  0.0  0.0      0     0 ?        I    16:57   0:04 [rcu_sched]
+root          15  0.0  0.0      0     0 ?        S    16:57   0:00 [migration/0]
+root          16  0.0  0.0      0     0 ?        S    16:57   0:00 [idle_inject/0]
+root          18  0.0  0.0      0     0 ?        S    16:57   0:00 [cpuhp/0]
+root          19  0.0  0.0      0     0 ?        S    16:57   0:00 [cpuhp/1]
+root          20  0.0  0.0      0     0 ?        S    16:57   0:00 [idle_inject/1]
+root          21  0.0  0.0      0     0 ?        S    16:57   0:00 [migration/1]
+root          22  0.0  0.0      0     0 ?        S    16:57   0:00 [ksoftirqd/1]
+root          24  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/1:0H-events_highpri]
+root          25  0.0  0.0      0     0 ?        S    16:57   0:00 [cpuhp/2]
+root          26  0.0  0.0      0     0 ?        S    16:57   0:00 [idle_inject/2]
+root          27  0.0  0.0      0     0 ?        S    16:57   0:00 [migration/2]
+root          28  0.0  0.0      0     0 ?        S    16:57   0:00 [ksoftirqd/2]
+root          30  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/2:0H-events_highpri]
+root          31  0.0  0.0      0     0 ?        S    16:57   0:00 [cpuhp/3]
+root          32  0.0  0.0      0     0 ?        S    16:57   0:00 [idle_inject/3]
+root          33  0.0  0.0      0     0 ?        S    16:57   0:00 [migration/3]
+root          34  0.0  0.0      0     0 ?        S    16:57   0:00 [ksoftirqd/3]
+root          36  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/3:0H-events_highpri]
+root          37  0.0  0.0      0     0 ?        S    16:57   0:00 [cpuhp/4]
+root          38  0.0  0.0      0     0 ?        S    16:57   0:00 [idle_inject/4]
+root          39  0.0  0.0      0     0 ?        S    16:57   0:00 [migration/4]
+root          40  0.0  0.0      0     0 ?        S    16:57   0:00 [ksoftirqd/4]
+root          42  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/4:0H-events_highpri]
+root          43  0.0  0.0      0     0 ?        S    16:57   0:00 [cpuhp/5]
+root          44  0.0  0.0      0     0 ?        S    16:57   0:00 [idle_inject/5]
+root          45  0.0  0.0      0     0 ?        S    16:57   0:00 [migration/5]
+root          46  0.0  0.0      0     0 ?        S    16:57   0:00 [ksoftirqd/5]
+root          48  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/5:0H-kblockd]
+root          49  0.0  0.0      0     0 ?        S    16:57   0:00 [cpuhp/6]
+root          50  0.0  0.0      0     0 ?        S    16:57   0:00 [idle_inject/6]
+root          51  0.0  0.0      0     0 ?        S    16:57   0:00 [migration/6]
+root          52  0.0  0.0      0     0 ?        S    16:57   0:03 [ksoftirqd/6]
+root          54  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/6:0H-events_highpri]
+root          55  0.0  0.0      0     0 ?        S    16:57   0:00 [cpuhp/7]
+root          56  0.0  0.0      0     0 ?        S    16:57   0:00 [idle_inject/7]
+root          57  0.0  0.0      0     0 ?        S    16:57   0:00 [migration/7]
+root          58  0.0  0.0      0     0 ?        S    16:57   0:00 [ksoftirqd/7]
+root          60  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/7:0H-events_highpri]
+root          61  0.0  0.0      0     0 ?        S    16:57   0:00 [kdevtmpfs]
+root          62  0.0  0.0      0     0 ?        I<   16:57   0:00 [inet_frag_wq]
+root          63  0.0  0.0      0     0 ?        S    16:57   0:00 [kauditd]
+root          64  0.0  0.0      0     0 ?        S    16:57   0:00 [khungtaskd]
+root          65  0.0  0.0      0     0 ?        S    16:57   0:00 [oom_reaper]
+root          66  0.0  0.0      0     0 ?        I<   16:57   0:00 [writeback]
+root          67  0.0  0.0      0     0 ?        S    16:57   0:00 [kcompactd0]
+root          68  0.0  0.0      0     0 ?        SN   16:57   0:00 [ksmd]
+root          69  0.0  0.0      0     0 ?        SN   16:57   0:00 [khugepaged]
+root          75  0.0  0.0      0     0 ?        I    16:57   0:00 [kworker/3:1-events]
+root         116  0.0  0.0      0     0 ?        I<   16:57   0:00 [kintegrityd]
+root         117  0.0  0.0      0     0 ?        I<   16:57   0:00 [kblockd]
+root         118  0.0  0.0      0     0 ?        I<   16:57   0:00 [blkcg_punt_bio]
+root         119  0.0  0.0      0     0 ?        I<   16:57   0:00 [tpm_dev_wq]
+root         120  0.0  0.0      0     0 ?        I<   16:57   0:00 [ata_sff]
+root         121  0.0  0.0      0     0 ?        I<   16:57   0:00 [md]
+root         122  0.0  0.0      0     0 ?        I<   16:57   0:00 [edac-poller]
+root         123  0.0  0.0      0     0 ?        I<   16:57   0:00 [devfreq_wq]
+root         124  0.0  0.0      0     0 ?        S    16:57   0:00 [watchdogd]
+root         127  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/0:1H-kblockd]
+root         130  0.0  0.0      0     0 ?        S    16:57   0:00 [kswapd0]
+root         131  0.0  0.0      0     0 ?        S    16:57   0:00 [ecryptfs-kthrea]
+root         134  0.0  0.0      0     0 ?        I<   16:57   0:00 [kthrotld]
+root         135  0.0  0.0      0     0 ?        S    16:57   0:00 [irq/122-pciehp]
+root         136  0.0  0.0      0     0 ?        S    16:57   0:00 [irq/123-aerdrv]
+root         137  0.0  0.0      0     0 ?        S    16:57   0:00 [irq/124-aerdrv]
+root         140  0.0  0.0      0     0 ?        I    16:57   0:00 [kworker/5:1-mm_percpu_wq]
+root         142  0.0  0.0      0     0 ?        I    16:57   0:00 [kworker/7:1-events]
+root         143  0.0  0.0      0     0 ?        I<   16:57   0:00 [acpi_thermal_pm]
+root         144  0.0  0.0      0     0 ?        I<   16:57   0:00 [vfio-irqfd-clea]
+root         146  0.0  0.0      0     0 ?        I<   16:57   0:00 [mld]
+root         147  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/1:1H-kblockd]
+root         148  0.0  0.0      0     0 ?        I<   16:57   0:00 [ipv6_addrconf]
+root         157  0.0  0.0      0     0 ?        I<   16:57   0:00 [kstrp]
+root         160  0.0  0.0      0     0 ?        I<   16:57   0:00 [zswap-shrink]
+root         168  0.0  0.0      0     0 ?        I<   16:57   0:00 [charger_manager]
+root         190  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/3:1H-kblockd]
+root         213  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/7:1H-events_highpri]
+root         228  0.0  0.0      0     0 ?        S    16:57   0:00 [scsi_eh_0]
+root         229  0.0  0.0      0     0 ?        I<   16:57   0:00 [scsi_tmf_0]
+root         235  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/2:1H-events_highpri]
+root         237  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/6:1H-events_highpri]
+root         239  0.0  0.0      0     0 ?        I<   16:57   0:00 [kworker/4:1H-kblockd]
+root         278  0.0  0.0      0     0 ?        I<   16:58   0:00 [kworker/5:1H-kblockd]
+root         279  0.0  0.0      0     0 ?        S    16:58   0:01 [jbd2/sda2-8]
+root         280  0.0  0.0      0     0 ?        I<   16:58   0:00 [ext4-rsv-conver]
+root         323  0.0  0.1  52632 20084 ?        S<s  16:58   0:01 /lib/systemd/systemd-journald
+root         349  0.0  0.0      0     0 ?        I    16:58   0:00 [kworker/2:3-events]
+root         454  0.0  0.0  25732  8276 ?        Ss   16:58   0:03 /lib/systemd/systemd-udevd
+root         501  0.0  0.0      0     0 ?        S    16:58   0:00 [irq/128-mei_me]
+root         510  0.0  0.0      0     0 ?        I<   16:58   0:00 [cryptd]
+root         536  0.0  0.0      0     0 ?        I    16:58   0:00 [kworker/4:2-mm_percpu_wq]
+root         561  0.0  0.0      0     0 ?        I<   16:58   0:00 [cfg80211]
+root         661  0.6  0.0      0     0 ?        S    16:58   0:45 [irq/129-rtw88_p]
+root         663  0.0  0.0      0     0 ?        S    16:58   0:00 [card0-crtc0]
+root         664  0.0  0.0      0     0 ?        S    16:58   0:00 [card0-crtc1]
+root         665  0.0  0.0      0     0 ?        S    16:58   0:00 [card0-crtc2]
+root        1070  0.0  0.0 242368  9348 ?        Ssl  16:58   0:00 /usr/lib/accountsservice/accounts-daemon
+root        1071  0.0  0.0   2548   768 ?        Ss   16:58   0:00 /usr/sbin/acpid
+root        1075  0.0  0.0   8428  4660 ?        Ss   16:58   0:00 /usr/lib/bluetooth/bluetoothd
+root        1076  0.0  0.0  11956  3092 ?        Ss   16:58   0:00 /usr/sbin/cron -f
+root        1077  0.0  0.0  31116  9028 ?        Ss   16:58   0:00 /usr/sbin/cupsd -l
+root        1079  0.0  0.1 339776 21188 ?        Ssl  16:58   0:03 /usr/sbin/NetworkManager --no-daemon
+root        1086  0.0  0.0  81908  3592 ?        Ssl  16:58   0:00 /usr/sbin/irqbalance --foreground
+root        1087  0.0  0.0 151116  1752 ?        Ssl  16:58   0:00 /usr/bin/lxcfs /var/lib/lxcfs
+root        1088  0.0  0.1  42492 21032 ?        Ss   16:58   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root        1090  0.0  0.1 244072 12516 ?        Ssl  16:58   0:02 /usr/lib/policykit-1/polkitd --no-debug
+root        1111  0.0  0.3 2293684 41604 ?       Ssl  16:58   0:05 /usr/lib/snapd/snapd
+root        1112  0.0  0.0 238152  6140 ?        Ssl  16:58   0:00 /usr/libexec/switcheroo-control
+root        1113  0.0  0.0  17432  8188 ?        Ss   16:58   0:00 /lib/systemd/systemd-logind
+root        1114  0.0  0.0  17000  5852 ?        Ss   16:58   0:00 /lib/systemd/systemd-machined
+root        1115  0.0  0.0 276404 10624 ?        Ssl  16:58   0:05 /usr/sbin/thermald --systemd --dbus-enable --adaptive
+root        1116  0.0  0.1 394800 14588 ?        Ssl  16:58   0:00 /usr/lib/udisks2/udisksd
+root        1117  0.0  0.0  14064  8928 ?        Ss   16:58   0:00 /sbin/wpa_supplicant -u -s -O /run/wpa_supplicant
+avahi       1141  0.0  0.0   8348   324 ?        S    16:58   0:00 avahi-daemon: chroot helper
+root        1211  0.0  0.1 173044 12564 ?        Ssl  16:58   0:00 /usr/sbin/cups-browsed
+root        1219  0.0  0.0 254772  9724 ?        Ssl  16:58   0:00 /usr/lib/upower/upowerd
+root        1229  0.0  0.0 241376 11644 ?        Ssl  16:58   0:00 /usr/sbin/ModemManager
+root        1264  0.0  0.2 1562080 35944 ?       Ssl  16:58   0:00 /usr/sbin/libvirtd
+root        1266  0.0  0.0 248192 11152 ?        Ssl  16:58   0:02 /snap/anbox/186/usr/bin/anbox container-manager --data-path=/var/snap/anbox/common/ --android-image=/snap/anbox/186/android.img --daemon --use-rootfs-overlay
+root        1267  0.0  0.0 1235804 11276 ?       Ssl  16:58   0:01 /snap/canonical-livepatch/384/canonical-livepatchd
+root        1269  0.0  0.1 120700 23012 ?        Ssl  16:58   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1274  0.0  0.4 2318764 48052 ?       Ssl  16:58   0:01 /usr/bin/containerd
+root        1342  0.0  0.0 242148  8556 ?        Ssl  16:58   0:00 /usr/sbin/gdm3
+root        1456  0.0  0.0   6564  4432 ?        Ss   16:59   0:00 /usr/sbin/apache2 -k start
+root        1591  0.0  0.0   2496   508 ?        S    16:59   0:00 bpfilter_umh
+root        1801  0.0  0.0   9280   344 ?        S    16:59   0:00 /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+root        1878  0.0  0.6 2191668 73668 ?       Ssl  16:59   0:01 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        2477  0.0  0.0 169912 11404 ?        Sl   17:00   0:00 gdm-session-worker [pam/gdm-password]
+root        2509  0.0  0.0      0     0 ?        S<   17:00   0:00 [krfcommd]
+root        3278  0.0  0.2 390740 30508 ?        Ssl  17:00   0:01 /usr/libexec/fwupd/fwupd
+root        5994  0.0  0.0      0     0 ?        I    17:27   0:03 [kworker/u16:1-events_unbound]
+root        8411  0.1  0.0      0     0 ?        I    17:53   0:07 [kworker/6:0-mm_percpu_wq]
+root        8535  0.0  0.0      0     0 ?        I    17:54   0:00 [kworker/7:0]
+root        8780  0.0  0.0      0     0 ?        I    17:59   0:00 [kworker/0:1-events]
+root        9044  0.0  0.0      0     0 ?        I    18:04   0:01 [kworker/u16:3-ext4-rsv-conversion]
+root       10035  0.0  0.0      0     0 ?        I    18:21   0:00 [kworker/4:1-events]
+root       10396  0.0  0.0      0     0 ?        I    18:28   0:00 [kworker/5:2]
+root       10958  0.0  0.0      0     0 ?        I    18:37   0:00 [kworker/u16:0-phy0]
+root       11359  0.0  0.0      0     0 ?        I<   18:45   0:00 [kworker/u17:3-rtw_tx_wq]
+root       11381  0.0  0.0      0     0 ?        I    18:45   0:00 [kworker/1:2-mm_percpu_wq]
+root       11642  0.0  0.0      0     0 ?        I<   18:50   0:00 [kworker/u17:1-rtw_tx_wq]
+root       11700  0.0  0.0      0     0 ?        I    18:51   0:00 [kworker/0:0]
+root       11701  0.0  0.0      0     0 ?        I    18:51   0:00 [kworker/3:0]
+root       11722  0.0  0.0      0     0 ?        I    18:52   0:00 [kworker/6:1-events]
+root       11986  0.0  0.0      0     0 ?        I    18:56   0:00 [kworker/2:1]
+root       11989  0.0  0.0      0     0 ?        I<   18:56   0:00 [kworker/u17:0-rtw_tx_wq]
+root       12070  0.0  0.0      0     0 ?        I    18:56   0:00 [kworker/1:0-events]
+root       12188  0.0  0.0      0     0 ?        I    18:58   0:00 [kworker/4:0]
+root       12189  0.0  0.0      0     0 ?        I    18:58   0:00 [kworker/6:2]
+root       12191  0.0  0.0      0     0 ?        I    18:58   0:00 [kworker/u16:2-phy0]
+root       12296  0.0  0.0      0     0 ?        I    18:59   0:00 [kworker/0:2]
+root       12334  0.0  0.0      0     0 ?        I<   19:00   0:00 [kworker/u17:2-rtw_tx_wq]
+tammy      12519  0.0  0.0  11576   720 pts/0    S+   19:02   0:00 grep root
