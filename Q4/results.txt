@@ -1,0 +1,5 @@
+File: f1.txt | Occurrences of 'Linux': 2
+File: f2.txt | Occurrences of 'Linux': 0
+File: f3.txt | Occurrences of 'Linux': 4
+File: f5.txt | Occurrences of 'Linux': 1
+File: f4.txt | Occurrences of 'Linux': 1
